@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-29",
- "revision": "2026-11-29 13:25 ET",
+ "revision": "2026-11-29 16:06 ET",
  "app_version_code": 37,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6014,7 +6014,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
@@ -6027,7 +6027,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6051,7 +6051,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
@@ -6064,7 +6064,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6088,7 +6088,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
@@ -6101,7 +6101,7 @@
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6122,10 +6122,10 @@
      "tid": "i-learned-to-fly-in-the-fire-t1",
      "n": 1,
      "marcas": {
-      "like": false,
+      "like": true,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
@@ -6135,10 +6135,10 @@
      "tid": "i-learned-to-fly-in-the-fire-t2",
      "n": 2,
      "marcas": {
-      "like": false,
+      "like": true,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6310,7 +6310,7 @@
    "toma": "Toma 2"
   }
  ],
- "decisiones_en": 1795976697693,
+ "decisiones_en": 1795986376418,
  "lanzamientos": {
   "proximo": {
    "titulo": "Wide Awake",
