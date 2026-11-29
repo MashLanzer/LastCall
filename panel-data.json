@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-29",
- "revision": "2026-11-29 12:54 ET",
+ "revision": "2026-11-29 13:25 ET",
  "app_version_code": 37,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -17,8 +17,8 @@
   "spotify_oyentes": 2,
   "youtube_subs": 8,
   "youtube_vistas": 1029,
-  "canciones": 158,
-  "tomas": 323
+  "canciones": 162,
+  "tomas": 331
  },
  "proximo_lanzamiento": {
   "titulo": "Siguiente sencillo",
@@ -314,8 +314,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "2am-t1",
+     "dur": "1:43",
+     "suno": "https://suno.com/song/41fc517c-1f61-4f8b-99e7-e6f07652a854",
+     "tid": "2am-v2-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -326,8 +327,9 @@
      }
     },
     {
-     "dur": "1:51",
-     "tid": "2am-t2",
+     "dur": "1:47",
+     "suno": "https://suno.com/song/4e789ac3-147a-4535-ad70-3f3a2a09f61f",
+     "tid": "2am-v2-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -348,8 +350,9 @@
    "tiene_portada": true,
    "tomas_detalle": [
     {
-     "dur": "2:02",
-     "tid": "wide-awake-t1",
+     "dur": "2:05",
+     "suno": "https://suno.com/song/68c0c69a-73bd-4cfa-ad38-781690b6d1ef",
+     "tid": "wide-awake-v2-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -360,33 +363,10 @@
      }
     },
     {
-     "dur": "1:49",
-     "tid": "wide-awake-t2",
+     "dur": "2:00",
+     "suno": "https://suno.com/song/17998832-b11f-48e6-a1a0-bf1f52ac2eea",
+     "tid": "wide-awake-v2-t2",
      "n": 2,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:36",
-     "tid": "wide-awake-t3",
-     "n": 3,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:44",
-     "tid": "wide-awake-t4",
-     "n": 4,
      "marcas": {
       "like": false,
       "dislike": false,
@@ -407,8 +387,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "red-moon-t1",
+     "dur": "2:40",
+     "suno": "https://suno.com/song/4cb81957-af98-42d3-b7d9-338bcd70a21b",
+     "tid": "red-moon-v2-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -419,8 +400,9 @@
      }
     },
     {
-     "dur": "2:01",
-     "tid": "red-moon-t2",
+     "dur": "2:43",
+     "suno": "https://suno.com/song/39527b67-ad6d-4bca-9e4a-1f72a4558bc4",
+     "tid": "red-moon-v2-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -442,8 +424,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "2am-t1",
+     "dur": "0:55",
+     "suno": "https://suno.com/song/4578653d-31b7-4373-a3a6-23e8bdd79c66",
+     "tid": "2am-stellar-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -454,8 +437,9 @@
      }
     },
     {
-     "dur": "1:51",
-     "tid": "2am-t2",
+     "dur": "0:50",
+     "suno": "https://suno.com/song/04968204-eb7e-4169-8b0c-2460bde802ec",
+     "tid": "2am-stellar-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -476,8 +460,9 @@
    "tiene_portada": true,
    "tomas_detalle": [
     {
-     "dur": "2:02",
-     "tid": "wide-awake-t1",
+     "dur": "1:33",
+     "suno": "https://suno.com/song/995dede6-d68a-42d4-bcfb-d4e21cc62400",
+     "tid": "wide-awake-stellar-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -488,33 +473,10 @@
      }
     },
     {
-     "dur": "1:49",
-     "tid": "wide-awake-t2",
+     "dur": "1:04",
+     "suno": "https://suno.com/song/fa1d7fd8-4b91-4aed-b4e4-75a886e5f867",
+     "tid": "wide-awake-stellar-t2",
      "n": 2,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:36",
-     "tid": "wide-awake-t3",
-     "n": 3,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:44",
-     "tid": "wide-awake-t4",
-     "n": 4,
      "marcas": {
       "like": false,
       "dislike": false,
@@ -535,8 +497,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "red-moon-t1",
+     "dur": "0:55",
+     "suno": "https://suno.com/song/688ab33c-fed2-4f78-897e-6dafc3b0c29a",
+     "tid": "red-moon-stellar-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -547,8 +510,9 @@
      }
     },
     {
-     "dur": "2:01",
-     "tid": "red-moon-t2",
+     "dur": "0:59",
+     "suno": "https://suno.com/song/1de7597b-7b7f-4895-b80f-94dd0bd25ea7",
+     "tid": "red-moon-stellar-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -570,8 +534,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "2am-t1",
+     "dur": "1:11",
+     "suno": "https://suno.com/song/05497581-7000-43ba-962c-fbe3de72aa2e",
+     "tid": "2am-stellar-full-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -582,8 +547,9 @@
      }
     },
     {
-     "dur": "1:51",
-     "tid": "2am-t2",
+     "dur": "1:21",
+     "suno": "https://suno.com/song/d93f3f02-60c4-433e-a135-0f14b3276f85",
+     "tid": "2am-stellar-full-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -604,8 +570,9 @@
    "tiene_portada": true,
    "tomas_detalle": [
     {
-     "dur": "2:02",
-     "tid": "wide-awake-t1",
+     "dur": "1:51",
+     "suno": "https://suno.com/song/fbc980fa-22d0-4f10-b3e4-d427cdc188d6",
+     "tid": "wide-awake-stellar-full-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -616,33 +583,10 @@
      }
     },
     {
-     "dur": "1:49",
-     "tid": "wide-awake-t2",
+     "dur": "1:54",
+     "suno": "https://suno.com/song/d988514d-1c50-479e-ba7a-b0b48ad4f5ba",
+     "tid": "wide-awake-stellar-full-t2",
      "n": 2,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:36",
-     "tid": "wide-awake-t3",
-     "n": 3,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:44",
-     "tid": "wide-awake-t4",
-     "n": 4,
      "marcas": {
       "like": false,
       "dislike": false,
@@ -663,8 +607,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "red-moon-t1",
+     "dur": "1:44",
+     "suno": "https://suno.com/song/a3b2fc1a-9a34-40a0-a91c-47b572255a83",
+     "tid": "red-moon-stellar-full-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -675,8 +620,9 @@
      }
     },
     {
-     "dur": "2:01",
-     "tid": "red-moon-t2",
+     "dur": "1:52",
+     "suno": "https://suno.com/song/e38d04e2-b1fa-4b19-b9b9-53ac1414b04a",
+     "tid": "red-moon-stellar-full-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -698,24 +644,26 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "2am-t1",
+     "dur": "2:30",
+     "suno": "https://suno.com/song/8e221f4f-4041-4eb0-b108-9babea819484",
+     "tid": "2am-stellar-fullv2-t1",
      "n": 1,
      "marcas": {
       "like": false,
-      "dislike": false,
+      "dislike": true,
       "produccion": false,
       "escuchada": true,
       "descartada": false
      }
     },
     {
-     "dur": "1:51",
-     "tid": "2am-t2",
+     "dur": "2:30",
+     "suno": "https://suno.com/song/94223837-e32b-46fb-8b7f-2ac822d1f4b0",
+     "tid": "2am-stellar-fullv2-t2",
      "n": 2,
      "marcas": {
       "like": false,
-      "dislike": false,
+      "dislike": true,
       "produccion": false,
       "escuchada": true,
       "descartada": false
@@ -732,49 +680,27 @@
    "tiene_portada": true,
    "tomas_detalle": [
     {
-     "dur": "2:02",
-     "tid": "wide-awake-t1",
+     "dur": "2:30",
+     "suno": "https://suno.com/song/4fea32db-5477-4ced-8e68-802f16bb018a",
+     "tid": "wide-awake-stellar-fullv2-t1",
      "n": 1,
      "marcas": {
       "like": false,
-      "dislike": false,
+      "dislike": true,
       "produccion": false,
       "escuchada": true,
       "descartada": false
      }
     },
     {
-     "dur": "1:49",
-     "tid": "wide-awake-t2",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/qyzdE2ShDRMkGrhb",
+     "tid": "wide-awake-stellar-fullv2-t2",
      "n": 2,
      "marcas": {
-      "like": false,
+      "like": true,
       "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:36",
-     "tid": "wide-awake-t3",
-     "n": 3,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
-      "escuchada": true,
-      "descartada": false
-     }
-    },
-    {
-     "dur": "1:44",
-     "tid": "wide-awake-t4",
-     "n": 4,
-     "marcas": {
-      "like": false,
-      "dislike": false,
-      "produccion": false,
+      "produccion": true,
       "escuchada": true,
       "descartada": false
      }
@@ -791,8 +717,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "red-moon-t1",
+     "dur": "2:30",
+     "suno": "https://suno.com/s/kuvYIbekZFf1YNZu",
+     "tid": "red-moon-stellar-fullv2-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -803,8 +730,9 @@
      }
     },
     {
-     "dur": "2:01",
-     "tid": "red-moon-t2",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/UYBdMuFJUhhIUy5o",
+     "tid": "red-moon-stellar-fullv2-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -937,24 +865,26 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "1:52",
-     "tid": "red-moon-t1",
+     "dur": "2:31",
+     "suno": "https://suno.com/song/eba81790-7ba7-4ea4-82f8-4699d535dc63",
+     "tid": "red-moon-nueva-t1",
      "n": 1,
      "marcas": {
       "like": false,
-      "dislike": false,
+      "dislike": true,
       "produccion": false,
       "escuchada": true,
       "descartada": false
      }
     },
     {
-     "dur": "2:01",
-     "tid": "red-moon-t2",
+     "dur": "2:29",
+     "suno": "https://suno.com/song/2ad3be1e-f4fb-4683-9f4b-db40c77a09fc",
+     "tid": "red-moon-nueva-t2",
      "n": 2,
      "marcas": {
       "like": false,
-      "dislike": false,
+      "dislike": true,
       "produccion": false,
       "escuchada": true,
       "descartada": false
@@ -1145,9 +1075,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/song/046f6439-cad0-48db-b761-f1115fcfc6c5",
-     "tid": "static-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/song/da3fb925-d1d1-4d47-88bb-542176e7f2bd",
+     "tid": "static-nueva-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -1158,9 +1088,9 @@
      }
     },
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/song/669b4d17-8569-460e-899c-b031f97aede6",
-     "tid": "static-t2",
+     "dur": "2:30",
+     "suno": "https://suno.com/song/aeb6d8d6-6db0-4c9a-ae1c-707d739017f5",
+     "tid": "static-nueva-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -1183,12 +1113,12 @@
    "tomas_detalle": [
     {
      "dur": "2:30",
-     "suno": "https://suno.com/song/cc9aff99-0759-43ce-97ee-3692ffa761f0",
-     "tid": "porcelain-t1",
+     "suno": "https://suno.com/song/eb9b1830-d0ef-4d61-8105-0a4f26c4dbac",
+     "tid": "porcelain-nueva-t1",
      "n": 1,
      "marcas": {
-      "like": false,
-      "dislike": true,
+      "like": true,
+      "dislike": false,
       "produccion": false,
       "escuchada": true,
       "descartada": false
@@ -1196,8 +1126,8 @@
     },
     {
      "dur": "2:30",
-     "suno": "https://suno.com/song/8b27dfb1-bcfc-4450-a3f6-44c93aa9c4df",
-     "tid": "porcelain-t2",
+     "suno": "https://suno.com/song/e54d0c2a-3464-479f-b077-b25bb8d32742",
+     "tid": "porcelain-nueva-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -1256,9 +1186,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/song/cc9aff99-0759-43ce-97ee-3692ffa761f0",
-     "tid": "porcelain-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/song/b11c9e95-bc04-4855-9f19-8e4317aae6e0",
+     "tid": "porcelain-voz-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -1269,9 +1199,9 @@
      }
     },
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/song/8b27dfb1-bcfc-4450-a3f6-44c93aa9c4df",
-     "tid": "porcelain-t2",
+     "dur": "2:28",
+     "suno": "https://suno.com/song/73019adc-916b-434a-bbe1-d2e0c0e620c2",
+     "tid": "porcelain-voz-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -1515,9 +1445,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/song/9e65a21d-e146-4358-9d47-5b837d95110d",
-     "tid": "second-skin-t1",
+     "dur": "2:01",
+     "suno": "https://suno.com/song/0c8d4d1b-672e-404d-b93b-29eba781832c",
+     "tid": "second-skin-v2-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -1528,9 +1458,9 @@
      }
     },
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/song/f96e6ef7-3948-45ec-bfef-12e56924c87d",
-     "tid": "second-skin-t2",
+     "dur": "2:30",
+     "suno": "https://suno.com/song/b3670fe2-90dc-4937-b81c-40c6c587b337",
+     "tid": "second-skin-v2-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -1922,9 +1852,9 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:31",
-     "suno": "https://suno.com/song/9bb6a82f-c056-4fc6-896b-6f878c7640e4",
-     "tid": "10-minutes-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/MiJvvwsu1bpgX6uU",
+     "tid": "10-minutes-nueva-t1",
      "n": 1,
      "marcas": {
       "like": false,
@@ -1935,9 +1865,9 @@
      }
     },
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/song/e99ccb82-05c1-4dea-8396-f0143512eb2a",
-     "tid": "10-minutes-t2",
+     "dur": "2:28",
+     "suno": "https://suno.com/s/DblagdCYfmJZSpoi",
+     "tid": "10-minutes-nueva-t2",
      "n": 2,
      "marcas": {
       "like": false,
@@ -6072,32 +6002,32 @@
    "estado": "En la Sala",
    "tomas": 2,
    "bpm": "130",
-   "duracion": "",
+   "duracion": "2:35",
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
-     "tid": "you-look-familiar-t1",
+     "dur": "2:35",
+     "suno": "https://suno.com/s/2FRWxqC7mXo84SM7",
+     "tid": "you-look-familiar-v2-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     },
     {
      "dur": "2:30",
-     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
-     "tid": "you-look-familiar-t2",
+     "suno": "https://suno.com/s/SxBtrJFLaReRb4Em",
+     "tid": "you-look-familiar-v2-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     }
@@ -6109,32 +6039,32 @@
    "estado": "En la Sala",
    "tomas": 2,
    "bpm": "125",
-   "duracion": "",
+   "duracion": "2:39",
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
-     "tid": "you-look-familiar-t1",
+     "dur": "2:39",
+     "suno": "https://suno.com/s/h1EQzKgfwrwvEvfm",
+     "tid": "you-look-familiar-v3-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     },
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
-     "tid": "you-look-familiar-t2",
+     "dur": "2:38",
+     "suno": "https://suno.com/s/jI5lgVrWd8LOryVS",
+     "tid": "you-look-familiar-v3-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     }
@@ -6146,37 +6076,74 @@
    "estado": "En la Sala",
    "tomas": 2,
    "bpm": "138",
-   "duracion": "",
+   "duracion": "2:38",
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:29",
-     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
-     "tid": "you-look-familiar-t1",
+     "dur": "2:38",
+     "suno": "https://suno.com/s/2VYXWNVnFaGZGk9F",
+     "tid": "you-look-familiar-v4-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     },
     {
-     "dur": "2:30",
-     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
-     "tid": "you-look-familiar-t2",
+     "dur": "2:38",
+     "suno": "https://suno.com/s/abokHJp3yumpkzml",
+     "tid": "you-look-familiar-v4-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": true,
+      "escuchada": false,
       "descartada": false
      }
     }
    ],
    "letra": "[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me how I know your name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again\n\n[Verse 1]\nRoom 214, third floor\nFlowers from the grocery store\nYou ask the nurse who brought them\nI did, ma'am — same as before\n\n[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me if we've met somewhere\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, every Sunday\"\nThen I tell you mine again\n\n[Verse 2]\nFour o'clock, your tea goes cold\nYou hum a tune, words all gone\nI sing the lines you leave out\nYou pat my hand and hum along\n\n[Instrumental String Swell]\n\n[Final Chorus]\nYou held my hand a little longer\nSmiled like we just met\nCalled me Daniel — that's his name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again"
+  },
+  {
+   "titulo": "I Learned to Fly in the Fire",
+   "estado": "En la Sala",
+   "tomas": 2,
+   "bpm": "132",
+   "duracion": "2:29",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:29",
+     "suno": "https://suno.com/s/6KWghbyh7vt1kmtz",
+     "tid": "i-learned-to-fly-in-the-fire-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:32",
+     "suno": "https://suno.com/s/cYqnEUymZkdyAqjx",
+     "tid": "i-learned-to-fly-in-the-fire-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\nYou thought you'd leave me on the ground\nBut I learned to fly inside the fire\nNow you see me pass and your ego hits the ground\n'Cause he who laughs last runs the game\n\n[Pre-Chorus]\nI kept every word you said\nLike a list I had to burn\n\n[Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine\n\n[Verse 2]\nNow you hear my name and you change the subject\nTell your friends it was luck, it was fate\nBut you were there when the fire started\nYou're just mad I walked out of the flames\n\n[Pre-Chorus]\nI kept every word you said\nLike a list I had to burn\n\n[Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine\n\n[Bridge]\nNo wings, no halo, no rescue\nJust a man who refused to stay down\n\n[Final Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine"
   }
  ],
  "publicaciones": [
@@ -6343,7 +6310,7 @@
    "toma": "Toma 2"
   }
  ],
- "decisiones_en": 1795924244158,
+ "decisiones_en": 1795976697693,
  "lanzamientos": {
   "proximo": {
    "titulo": "Wide Awake",
