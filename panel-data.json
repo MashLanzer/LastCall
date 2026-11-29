@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-28",
- "revision": "2026-11-28 23:01 ET",
+ "revision": "2026-11-28 23:08 ET",
  "app_version_code": 37,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6066,6 +6066,117 @@
     }
    ],
    "letra": "[Chorus]\nTwo cups on the counter\nYours with sugar, two\nShe stopped asking months ago\nI saved you a seat\nSame booth, same side\nOne year this Friday\n\n[Verse 1]\nYour name's still in the group chat\nNobody types, nobody's brave\nYour birthday's in my calendar\nThe ninth — still lights up my phone\n\n[Chorus]\nTwo cups on the counter\nYours with sugar, two\nShe pours it now without a word\nI saved you a seat\nSame booth, same side\nYours goes cold again\n\n[Verse 2]\nTwo spoons, one untouched\nSteam gone off yours by now\nI nod like it's a normal thing\nA table set for two somehow\n\n[Instrumental Band Break]\n\n[Final Chorus]\nTwo cups on the counter\nYours with sugar, two\nA stranger's sitting in your seat\nI saved you a seat — too late\nSo I drink mine standing up\nAnd leave yours next to it"
+  },
+  {
+   "titulo": "You Look Familiar (v2 estilo Sleep Tight)",
+   "estado": "En la Sala",
+   "tomas": 2,
+   "bpm": "130",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:35",
+     "suno": "https://suno.com/s/2FRWxqC7mXo84SM7",
+     "tid": "you-look-familiar-v2-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:30",
+     "suno": "https://suno.com/s/SxBtrJFLaReRb4Em",
+     "tid": "you-look-familiar-v2-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me how I know your name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again\n\n[Verse 1]\nRoom 214, third floor\nFlowers from the grocery store\nYou ask the nurse who brought them\nI did, ma'am — same as before\n\n[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me if we've met somewhere\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, every Sunday\"\nThen I tell you mine again\n\n[Verse 2]\nFour o'clock, your tea goes cold\nYou hum a tune, words all gone\nI sing the lines you leave out\nYou pat my hand and hum along\n\n[Instrumental String Swell]\n\n[Final Chorus]\nYou held my hand a little longer\nSmiled like we just met\nCalled me Daniel — that's his name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again"
+  },
+  {
+   "titulo": "You Look Familiar (v3 estilo Wide Awake)",
+   "estado": "En la Sala",
+   "tomas": 2,
+   "bpm": "125",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:39",
+     "suno": "https://suno.com/s/h1EQzKgfwrwvEvfm",
+     "tid": "you-look-familiar-v3-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:38",
+     "suno": "https://suno.com/s/jI5lgVrWd8LOryVS",
+     "tid": "you-look-familiar-v3-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me how I know your name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again\n\n[Verse 1]\nRoom 214, third floor\nFlowers from the grocery store\nYou ask the nurse who brought them\nI did, ma'am — same as before\n\n[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me if we've met somewhere\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, every Sunday\"\nThen I tell you mine again\n\n[Verse 2]\nFour o'clock, your tea goes cold\nYou hum a tune, words all gone\nI sing the lines you leave out\nYou pat my hand and hum along\n\n[Instrumental String Swell]\n\n[Final Chorus]\nYou held my hand a little longer\nSmiled like we just met\nCalled me Daniel — that's his name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again"
+  },
+  {
+   "titulo": "You Look Familiar (v4 libre synthwave)",
+   "estado": "En la Sala",
+   "tomas": 2,
+   "bpm": "138",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:38",
+     "suno": "https://suno.com/s/2VYXWNVnFaGZGk9F",
+     "tid": "you-look-familiar-v4-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:38",
+     "suno": "https://suno.com/s/abokHJp3yumpkzml",
+     "tid": "you-look-familiar-v4-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me how I know your name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again\n\n[Verse 1]\nRoom 214, third floor\nFlowers from the grocery store\nYou ask the nurse who brought them\nI did, ma'am — same as before\n\n[Chorus]\nYou hold my hand like a stranger's\nSmile like we just met\nAsk me if we've met somewhere\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, every Sunday\"\nThen I tell you mine again\n\n[Verse 2]\nFour o'clock, your tea goes cold\nYou hum a tune, words all gone\nI sing the lines you leave out\nYou pat my hand and hum along\n\n[Instrumental String Swell]\n\n[Final Chorus]\nYou held my hand a little longer\nSmiled like we just met\nCalled me Daniel — that's his name\n\"You look familiar,\" you say\nAnd I say, \"Yes ma'am, I get that\"\nThen I tell you mine again"
   }
  ],
  "publicaciones": [
