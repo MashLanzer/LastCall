@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-11-28",
- "revision": "2026-11-28 23:08 ET",
+ "actualizado": "2026-11-29",
+ "revision": "2026-11-29 12:54 ET",
  "app_version_code": 37,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -15,10 +15,10 @@
  },
  "stats": {
   "spotify_oyentes": 2,
-  "youtube_subs": 7,
-  "youtube_vistas": 999,
-  "canciones": 152,
-  "tomas": 311
+  "youtube_subs": 8,
+  "youtube_vistas": 1029,
+  "canciones": 158,
+  "tomas": 323
  },
  "proximo_lanzamiento": {
   "titulo": "Siguiente sencillo",
@@ -6076,28 +6076,28 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:35",
-     "suno": "https://suno.com/s/2FRWxqC7mXo84SM7",
-     "tid": "you-look-familiar-v2-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
+     "tid": "you-look-familiar-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
     {
      "dur": "2:30",
-     "suno": "https://suno.com/s/SxBtrJFLaReRb4Em",
-     "tid": "you-look-familiar-v2-t2",
+     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
+     "tid": "you-look-familiar-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6113,28 +6113,28 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:39",
-     "suno": "https://suno.com/s/h1EQzKgfwrwvEvfm",
-     "tid": "you-look-familiar-v3-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
+     "tid": "you-look-familiar-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
     {
-     "dur": "2:38",
-     "suno": "https://suno.com/s/jI5lgVrWd8LOryVS",
-     "tid": "you-look-familiar-v3-t2",
+     "dur": "2:30",
+     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
+     "tid": "you-look-familiar-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6150,28 +6150,28 @@
    "tiene_portada": false,
    "tomas_detalle": [
     {
-     "dur": "2:38",
-     "suno": "https://suno.com/s/2VYXWNVnFaGZGk9F",
-     "tid": "you-look-familiar-v4-t1",
+     "dur": "2:29",
+     "suno": "https://suno.com/s/gaYDXEFVv0vYhJzV",
+     "tid": "you-look-familiar-t1",
      "n": 1,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     },
     {
-     "dur": "2:38",
-     "suno": "https://suno.com/s/abokHJp3yumpkzml",
-     "tid": "you-look-familiar-v4-t2",
+     "dur": "2:30",
+     "suno": "https://suno.com/s/i78H5Lzgbc6LgLvY",
+     "tid": "you-look-familiar-t2",
      "n": 2,
      "marcas": {
       "like": false,
       "dislike": false,
       "produccion": false,
-      "escuchada": false,
+      "escuchada": true,
       "descartada": false
      }
     }
@@ -6449,6 +6449,11 @@
     "fecha": "2026-11-17",
     "spotify_oyentes": 2,
     "youtube_subs": 7
+   },
+   {
+    "fecha": "2026-11-29",
+    "spotify_oyentes": 2,
+    "youtube_subs": 8
    }
   ],
   "canciones": {
@@ -6602,11 +6607,11 @@
    "estadisticas": [
     [
      "Video oficial (YouTube)",
-     "62 vistas · 27/11/2026"
+     "66 vistas · 29/11/2026"
     ],
     [
      "Lyric Video (YouTube)",
-     "107 vistas · 27/11/2026"
+     "108 vistas · 29/11/2026"
     ],
     [
      "Curadores",
@@ -6667,7 +6672,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 27/11/2026 · 3 vistas al 28/11/2026"
+     "En vivo · público desde el 27/11/2026 · 4 vistas al 29/11/2026"
     ],
     [
      "Serie promo",
