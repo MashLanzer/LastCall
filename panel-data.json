@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-29",
- "revision": "2026-11-29 19:38 ET",
+ "revision": "2026-11-29 19:43 ET",
  "app_version_code": 39,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6923,5 +6923,6 @@
     "patron": "La noche en que casi no vuelve: bar, vicio, culpa y una llamada que salva («LAST CALL», «SINS»: «Padre, perdóname»). Cuenta dentro del gancho («One more shot… two more bumps…») y repite el remate hasta que duele."
    }
   ]
- }
+ },
+ "app_sha256": "8a46bcff866e6e0e54990ff4148933c6b7d23497baefe37ab268bd55ea72dc90"
 }
