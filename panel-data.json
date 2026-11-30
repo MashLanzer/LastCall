@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-29",
- "revision": "2026-11-29 23:24 ET",
+ "revision": "2026-11-30 16:44 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6124,7 +6124,7 @@
      "marcas": {
       "like": true,
       "dislike": false,
-      "produccion": false,
+      "produccion": true,
       "escuchada": true,
       "descartada": false
      }
@@ -6347,7 +6347,7 @@
    "toma": "Toma 2"
   }
  ],
- "decisiones_en": 1796012682276,
+ "decisiones_en": 1796075058359,
  "lanzamientos": {
   "proximo": {
    "titulo": "Wide Awake",
