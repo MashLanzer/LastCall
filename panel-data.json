@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-11-29",
- "revision": "2026-11-29 19:45 ET",
+ "revision": "2026-11-29 20:05 ET",
  "app_version_code": 40,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -4994,7 +4994,7 @@
      "tid": "say-it-back-t1",
      "n": 1,
      "marcas": {
-      "like": true,
+      "like": false,
       "dislike": false,
       "produccion": false,
       "escuchada": true,
@@ -6347,7 +6347,7 @@
    "toma": "Toma 2"
   }
  ],
- "decisiones_en": 1795999523026,
+ "decisiones_en": 1796000721549,
  "lanzamientos": {
   "proximo": {
    "titulo": "Wide Awake",
