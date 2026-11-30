@@ -2,7 +2,7 @@
  "version": 2,
  "actualizado": "2026-11-29",
  "revision": "2026-11-29 19:45 ET",
- "app_version_code": 39,
+ "app_version_code": 40,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
   "nombre": "LAST CALL",
@@ -6924,5 +6924,5 @@
    }
   ]
  },
- "app_sha256": "8a46bcff866e6e0e54990ff4148933c6b7d23497baefe37ab268bd55ea72dc90"
+ "app_sha256": "048cbfd1547f06b17c289427c4e91ce61c9f9a5e97e70b001f842ad10fb7e80b"
 }
