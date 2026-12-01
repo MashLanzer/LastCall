@@ -1,7 +1,7 @@
 {
  "version": 2,
  "actualizado": "2026-12-01",
- "revision": "2026-12-01 01:29 ET",
+ "revision": "2026-12-01 12:53 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -15,8 +15,8 @@
  },
  "stats": {
   "spotify_oyentes": 2,
-  "youtube_subs": 8,
-  "youtube_vistas": 1029,
+  "youtube_subs": 10,
+  "youtube_vistas": 1084,
   "canciones": 163,
   "tomas": 333
  },
@@ -6569,6 +6569,11 @@
     "fecha": "2026-11-29",
     "spotify_oyentes": 2,
     "youtube_subs": 8
+   },
+   {
+    "fecha": "2026-12-01",
+    "spotify_oyentes": 2,
+    "youtube_subs": 10
    }
   ],
   "canciones": {
@@ -6722,11 +6727,11 @@
    "estadisticas": [
     [
      "Video oficial (YouTube)",
-     "66 vistas · 29/11/2026"
+     "66 vistas · 01/12/2026"
     ],
     [
      "Lyric Video (YouTube)",
-     "108 vistas · 29/11/2026"
+     "109 vistas · 01/12/2026"
     ],
     [
      "Curadores",
@@ -6787,7 +6792,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 27/11/2026 · 4 vistas al 29/11/2026"
+     "En vivo · público desde el 27/11/2026 · 5 vistas al 01/12/2026"
     ],
     [
      "Serie promo",
