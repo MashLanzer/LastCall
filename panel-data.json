@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-11-30",
- "revision": "2026-11-30 16:49 ET",
+ "actualizado": "2026-12-01",
+ "revision": "2026-12-01 01:29 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6181,6 +6181,117 @@
     }
    ],
    "letra": "[Verse 1]\nI still make two cups in the morning\nYours goes cold on the counter\nI still drive the long way past your street\nDon't even know why I bother\n\n[Chorus]\nIt doesn't hurt like it used to\nBut I still look for you out of habit\nI learned to live without you\nBut the silence still asks about you\n\n[Verse 2]\nI still check my phone at midnight\nYour name's not on the screen\nI learned to sleep on my side of the bed\nBut the middle keeps pulling me in\n\n[Chorus]\nIt doesn't hurt like it used to\nBut I still look for you out of habit\nI learned to live without you\nBut the silence still asks about you\n\n[Bridge]\nHabits don't need a reason\nThey just stay when the love is gone\nMy hands keep reaching for you\nLong after my heart moved on\n\n[Final Chorus]\nIt doesn't hurt like it used to\nBut I still look for you out of habit\nI learned to live without you\nNow the silence stopped asking about you"
+  },
+  {
+   "titulo": "I Swallowed the Key",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:26",
+     "suno": "https://suno.com/s/dn1g73XSJwhXXSHy",
+     "tid": "i-swallowed-the-key-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:55",
+     "suno": "https://suno.com/s/8VdUvCO4AipQWmbz",
+     "tid": "i-swallowed-the-key-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\nYou kept a spare key under my mat\nCame back at two like you still lived here\nToothbrush by my sink again\nLike leaving was a souvenir\n\n[Pre-Chorus]\nSo I changed the locks on a Tuesday\nOne last copy — and I know what I did\n\n[Chorus]\nI swallowed the key\nThere's no way back in\nYou had a hundred doors in this town\nYou kept picking mine to break in\nI swallowed the key\nAnd I'd swallow it again\n\n[Verse 2]\nNow you text from a number I don't know\n\"Miss the man that I used to be\"\nHe's the one who left the porch light on\nHe don't live here anymore\n\n[Pre-Chorus]\nSo I changed the locks on a Tuesday\nOne last copy — and I know what I did\n\n[Chorus]\nI swallowed the key\nThere's no way back in\nYou had a hundred doors in this town\nYou kept picking mine to break in\nI swallowed the key\nAnd I'd swallow it again\n\n[Bridge]\nGo ahead, knock 'til your knuckles bleed\nThe door ain't the thing that changed — it's me\n\n[Final Chorus]\nI swallowed the key\nThere's no way back in\nYou had a hundred doors in this town\nYou kept picking mine to break in\nI swallowed the key\nAnd I'd swallow it again"
+  },
+  {
+   "titulo": "Love Me Sober",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:38",
+     "suno": "https://suno.com/s/s0lP7d463UxR8wdd",
+     "tid": "love-me-sober-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:21",
+     "suno": "https://suno.com/s/6FrFJaGkKneC4fNn",
+     "tid": "love-me-sober-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Chorus]\nLove me sober or don't love me at all\nYou only say it when the whiskey talks\nLove me sober, in the daylight, standing tall\nOr watch me walk, watch me walk\n\n[Verse 1]\nYou call me up when the bar shuts down\nLipstick on a glass that ain't mine\nBy Sunday noon you're a ghost again\nAnd I'm the one paying for Friday night\n\n[Pre-Chorus]\nSay it with a clear head\nSay it like you mean it\n\n[Chorus]\nLove me sober or don't love me at all\nYou only say it when the whiskey talks\nLove me sober, in the daylight, standing tall\nOr watch me walk, watch me walk\n\n[Verse 2]\nI've been the arms at the end of your worst nights\nThe couch, the ride, the alibi\nBut I ain't ever been the man you choose\nWhen your eyes are dry\n\n[Bridge]\nLove me sober, love me sober\nOr let me go\n\n[Final Chorus]\nLove me sober or don't love me at all\nYou only say it when the whiskey talks\nLove me sober, in the daylight, standing tall\nOr watch me walk, watch me walk"
+  },
+  {
+   "titulo": "I Ain't Your Plan B",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:44",
+     "suno": "https://suno.com/s/58EEeVt8rM1TWC4Z",
+     "tid": "i-aint-your-plan-b-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:51",
+     "suno": "https://suno.com/s/vTWo5wYEWnDkelWa",
+     "tid": "i-aint-your-plan-b-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\n1:47 on my screen\n\"U up?\" — yeah, I seen it\nHe didn't answer, so you called me\nI know exactly what this means\n\n[Pre-Chorus]\nSaved in your phone under somebody else's name\nTonight that name don't pick up the same\n\n[Chorus]\nI ain't your plan B\nI ain't your second call\nWhen he don't want you, you want me\nGirl, that ain't love at all\nI ain't your plan B\nTonight the line goes dead\n\n[Verse 2]\nYou tell your friends I'm just a friend\nYou tell me I'm the one at 2 AM\nCan't be both — so pick your lie\nI already picked: goodbye\n\n[Pre-Chorus]\nSaved in your phone under somebody else's name\nTonight that name don't pick up the same\n\n[Chorus]\nI ain't your plan B\nI ain't your second call\nWhen he don't want you, you want me\nGirl, that ain't love at all\nI ain't your plan B\nTonight the line goes dead\n\n[Bridge]\nPlan B, plan B — that's all I ever was\nNot tonight, not anymore\n\n[Final Chorus]\nI ain't your plan B\nI ain't your second call\nWhen he don't want you, you want me\nGirl, that ain't love at all\nI ain't your plan B\nTonight the line stays dead"
   }
  ],
  "publicaciones": [
