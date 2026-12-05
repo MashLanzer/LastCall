@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-12-04",
- "revision": "2026-12-04 21:29 ET",
+ "actualizado": "2026-12-05",
+ "revision": "2026-12-05 00:09 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -6403,6 +6403,117 @@
     }
    ],
    "letra": "[Verse 1]\nInvitation on my fridge\nMagnet holding up the lie\nMy name spelled wrong, plus a guest\nLike I got someone on my side\n\n[Pre-Chorus]\nChurch on Fifth, two blocks from the bar\nWhere you swore I was the one\n\n[Chorus]\nI won't be there, I won't be there\nSmile for the photos — I won't be there\nRaise a glass to the bride — I won't be there\nI won't be there, I won't be there\n\n[Verse 2]\nHe's got the job, he's got the house\nHe's got the tame version of you\nI got the 3 AM one\nThe one he never knew\n\n[Pre-Chorus]\nYou want me there to prove you're kind\nWant my face in the back row, crying\n\n[Chorus]\nI won't be there, I won't be there\nSmile for the photos — I won't be there\nRaise a glass to the bride — I won't be there\nI won't be there, I won't be there\n\n[Bridge]\nI won't be there\nI won't be there\nI won't be there\nI won't be there\n\n[Final Chorus]\nI won't be there, I won't be there\nSmile for the photos — I won't be there\nRaise a glass to the bride — I won't be there\nI won't be there, I won't be there\n\n[Outro]\nSent the gift card anyway\nFifty bucks and nothing to say"
+  },
+  {
+   "titulo": "She Calls Him Dad",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:29",
+     "suno": "https://suno.com/s/uVoWV9WjYwFrxubD",
+     "tid": "she-calls-him-dad-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:29",
+     "suno": "https://suno.com/s/27iIH8svvKwzHuC3",
+     "tid": "she-calls-him-dad-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\nCourt paper says every other Friday\nSix o'clock, I park across the street\nShe comes running with her backpack\nWaves at him — he's standing in the doorway\n\n[Chorus]\nShe calls him Dad\nSays it easy, says it laughing\nShe calls him Dad\nAnd I just smile like it don't kill me\nFourteen nights a month he's tucking her in\nTwo of them are mine — she calls him Dad\n\n[Verse 2]\nHe taught her riding with the training wheels off\nDriveway lessons in the summer heat\nI got the video a day late\nWatched it in my truck on repeat\n\n[Chorus]\nShe calls him Dad\nSays it easy, says it laughing\nShe calls him Dad\nAnd I just smile like it don't kill me\nFourteen nights a month he's tucking her in\nTwo of them are mine — she calls him Dad\n\n[Bridge]\nSchool gate, Tuesday, I came early\nShe saw him first — she always does\n\"Dad!\" — and the whole yard heard it\nShe hugged his legs, then waved at me\n\n[Final Chorus]\nShe calls him Dad\nSays it easy, says it laughing\nShe calls him Dad\nAnd I just smile like it don't kill me\nShe calls him Dad — she calls me by my name"
+  },
+  {
+   "titulo": "Once a Year",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:20",
+     "suno": "https://suno.com/s/a0Vq1j9BQiDG5tI0",
+     "tid": "once-a-year-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "2:29",
+     "suno": "https://suno.com/s/9lgCI6iBX0E2AaDQ",
+     "tid": "once-a-year-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\nThree hundred sixty-four days of nothing\nNo call, no \"hey,\" no sign of life\nThen my phone lights up at 11:58\nLike clockwork — like I'm still somebody\n\n[Chorus]\n\"Hbd. Hope you're good.\"\nThat's all I get — once a year\nFour words and a period\nAnd I read it like a letter\n\"Hbd. Hope you're good.\"\nYou remember me once a year\n\n[Verse 2]\nYeah, I screenshot it — don't judge me\nOnly proof left that you know my name\nHer new picture's lit by candles\nAt a table that ain't mine no more\n\n[Chorus]\n\"Hbd. Hope you're good.\"\nThat's all I get — once a year\nFour words and a period\nAnd I read it like a letter\n\"Hbd. Hope you're good.\"\nYou remember me once a year\n\n[Bridge]\n\"I miss you\" — delete it\n\"Where'd you go?\" — delete it\n\"Thanks\" — that's the one I send\n\n[Final Chorus]\nThis year I watched the clock hit midnight\n11:58 came and went\nNo four words, no period, nothing\nLosing you once a year hurt less than this"
+  },
+  {
+   "titulo": "I Kept Your Secret",
+   "estado": "Bancada",
+   "tomas": 0,
+   "bpm": "",
+   "duracion": "",
+   "tiene_portada": false,
+   "tomas_detalle": [
+    {
+     "dur": "2:28",
+     "suno": "https://suno.com/s/7m0rwGY4t88ykxbT",
+     "tid": "i-kept-your-secret-t1",
+     "n": 1,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    },
+    {
+     "dur": "1:27",
+     "suno": "https://suno.com/s/Jk3v0IlJ0JNOAgoU",
+     "tid": "i-kept-your-secret-t2",
+     "n": 2,
+     "marcas": {
+      "like": false,
+      "dislike": false,
+      "produccion": false,
+      "escuchada": false,
+      "descartada": false
+     }
+    }
+   ],
+   "letra": "[Verse 1]\nYou told my mama 'bout the pills\n'Bout the forty days I disappeared\nShe called me crying on a Sunday\nAsking why her son ain't call her first\nYou told your friends at your sister's table\nEvery ugly thing I whispered in the dark\n\n[Chorus]\nI kept your secret\nEverybody asks and I keep it\nWhat went down that night in Georgia\nDies with me — and I mean it\nYou told mine to the whole damn world\nI kept your secret\n\n[Verse 2]\nPeople ask me why you left\nI say \"work,\" I say \"timing\"\nTwo years of lying for you\nComes out of me like breathing\n\n[Chorus]\nI kept your secret\nEverybody asks and I keep it\nWhat went down that night in Georgia\nDies with me — and I mean it\nYou told mine to the whole damn world\nI kept your secret\n\n[Verse 3]\nAsk me anything about her\nWatch me go quiet\n\n[Breakdown]\nI kept it, I kept it, I kept your secret\nI kept it, I kept it, I kept your secret\n\n[Final Chorus]\nI kept your secret\nEverybody asks and I keep it\nWhat went down that night in Georgia\nDies with me — and I mean it\nYou told mine to the whole damn world\nAnd I'd still keep yours tomorrow"
   }
  ],
  "publicaciones": [
