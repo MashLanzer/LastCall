@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-12-05",
- "revision": "2026-12-05 02:29 ET",
+ "actualizado": "2026-12-06",
+ "revision": "2026-12-06 13:02 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -16,9 +16,9 @@
  "stats": {
   "spotify_oyentes": 2,
   "youtube_subs": 10,
-  "youtube_vistas": 1134,
-  "canciones": 163,
-  "tomas": 333
+  "youtube_vistas": 1374,
+  "canciones": 166,
+  "tomas": 339
  },
  "proximo_lanzamiento": {
   "titulo": "Siguiente sencillo",
@@ -4664,7 +4664,7 @@
   },
   {
    "titulo": "Answer Me",
-   "estado": "En la Sala",
+   "estado": "Bancada",
    "tomas": 6,
    "bpm": "133",
    "duracion": "2:30",
@@ -6406,10 +6406,10 @@
   },
   {
    "titulo": "She Calls Him Dad",
-   "estado": "Bancada",
-   "tomas": 0,
-   "bpm": "",
-   "duracion": "",
+   "estado": "TOMAS PARA DECIDIR",
+   "tomas": 2,
+   "bpm": "127",
+   "duracion": "2:29",
    "tiene_portada": false,
    "tomas_detalle": [
     {
@@ -6443,10 +6443,10 @@
   },
   {
    "titulo": "Once a Year",
-   "estado": "Bancada",
-   "tomas": 0,
-   "bpm": "",
-   "duracion": "",
+   "estado": "TOMAS PARA DECIDIR",
+   "tomas": 2,
+   "bpm": "132",
+   "duracion": "2:20",
    "tiene_portada": false,
    "tomas_detalle": [
     {
@@ -6480,10 +6480,10 @@
   },
   {
    "titulo": "I Kept Your Secret",
-   "estado": "Bancada",
-   "tomas": 0,
-   "bpm": "",
-   "duracion": "",
+   "estado": "TOMAS PARA DECIDIR",
+   "tomas": 2,
+   "bpm": "139",
+   "duracion": "2:28",
    "tiene_portada": false,
    "tomas_detalle": [
     {
@@ -7060,11 +7060,11 @@
    "estadisticas": [
     [
      "Video oficial (YouTube)",
-     "68 vistas · 04/12/2026"
+     "68 vistas · 06/12/2026"
     ],
     [
      "Lyric Video (YouTube)",
-     "110 vistas · 04/12/2026"
+     "113 vistas · 06/12/2026"
     ],
     [
      "Curadores",
@@ -7125,7 +7125,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 27/11/2026 · 5 vistas al 04/12/2026"
+     "En vivo · público desde el 27/11/2026 · 7 vistas al 06/12/2026"
     ],
     [
      "Serie promo",
