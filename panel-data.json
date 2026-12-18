@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-12-17",
- "revision": "2026-12-17 12:53 ET",
+ "actualizado": "2026-12-18",
+ "revision": "2026-12-18 12:54 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -21,11 +21,11 @@
   "tomas": 339
  },
  "proximo_lanzamiento": {
-  "titulo": "Siguiente sencillo",
-  "fecha_iso": "2026-12-18",
-  "texto": "Sale el viernes 18/12/2026 · cadencia de sencillos cada 3 semanas · la canción sale de las marcas de la Sala",
+  "titulo": "Sencillo de enero",
+  "fecha_iso": "2027-01-08",
+  "texto": "Sale el 08/01/2027 · cadencia de sencillos cada 3 semanas",
   "presave": "",
-  "fecha_hora_iso": "2026-12-18T00:00:00-05:00"
+  "fecha_hora_iso": "2027-01-08T00:00:00-05:00"
  },
  "canciones": [
   {
@@ -6110,7 +6110,7 @@
   },
   {
    "titulo": "I Learned to Fly in the Fire",
-   "estado": "En la Sala",
+   "estado": "Lanzada",
    "tomas": 2,
    "bpm": "132",
    "duracion": "2:29",
@@ -6707,6 +6707,36 @@
    "upc": "700081377557",
    "isrc": "QTAF72609135",
    "nota": ""
+  },
+  {
+   "cancion": "Fly in the Fire",
+   "plataforma": "Spotify",
+   "fecha": "18/12/2026",
+   "detalle": "En vivo · DistroKid · lanzamiento 18/12/2026",
+   "enlace": "https://open.spotify.com/track/666aw7H5NGZVVFeZDZx8Xd",
+   "upc": "",
+   "isrc": "",
+   "nota": "Verificada pública en Spotify el 18/12/2026 (fecha de salida 18/12/2026, duración 2:29) en el artista LAST CALL. Toma de la Sala: «I Learned to Fly in the Fire» T1 (producción)."
+  },
+  {
+   "cancion": "Fly in the Fire",
+   "plataforma": "YouTube — video oficial (visualizer)",
+   "fecha": "18/12/2026",
+   "detalle": "En vivo · público · video oficial",
+   "enlace": "https://www.youtube.com/watch?v=G2ZsAJ6E8eA",
+   "upc": "",
+   "isrc": "",
+   "nota": "Verificado por la API de YouTube el 18/12/2026: público, 4 vistas. Miniatura personalizada y divulgación de contenido sintético activadas en la subida."
+  },
+  {
+   "cancion": "Fly in the Fire",
+   "plataforma": "HyperFollow",
+   "fecha": "18/12/2026",
+   "detalle": "Página del lanzamiento en vivo",
+   "enlace": "https://distrokid.com/hyperfollow/lastcall14/fly-in-the-fire",
+   "upc": "",
+   "isrc": "",
+   "nota": "Enlace citado en la descripción del video oficial de YouTube."
   }
  ],
  "calendario": [
@@ -6719,8 +6749,8 @@
   {
    "fecha": "18/12/2026",
    "tipo": "lanzamiento",
-   "titulo": "Siguiente sencillo",
-   "detalle": "Cadencia de sencillos cada 3 semanas; la canción sale de tus marcas de la Sala"
+   "titulo": "Lanzamiento de «Fly in the Fire»",
+   "detalle": "Sencillo en vivo en Spotify y video oficial en YouTube el 18/12/2026 · cadencia de sencillos cada 3 semanas"
   },
   {
    "fecha": "08/01/2027",
@@ -6851,7 +6881,7 @@
    },
    {
     "fecha_iso": "2026-12-18",
-    "titulo": ""
+    "titulo": "Fly in the Fire"
    },
    {
     "fecha_iso": "2027-01-08",
@@ -6867,6 +6897,11 @@
     "titulo": "Wide Awake",
     "paso": "Lanzada el 27/11/2026 — en vivo en 24 tiendas, YouTube y SoundCloud",
     "detalle": "La toma subida es «Wide Awake (Stellar Cut Full v2)» T2"
+   },
+   {
+    "titulo": "Fly in the Fire",
+    "paso": "Lanzada el 18/12/2026 — en vivo en Spotify y video oficial en YouTube",
+    "detalle": "La toma subida es «I Learned to Fly in the Fire» T1"
    }
   ],
   "curadores": [
@@ -7065,11 +7100,11 @@
    "estadisticas": [
     [
      "Video oficial (YouTube)",
-     "73 vistas · 17/12/2026"
+     "74 vistas · 18/12/2026"
     ],
     [
      "Lyric Video (YouTube)",
-     "117 vistas · 17/12/2026"
+     "117 vistas · 18/12/2026"
     ],
     [
      "Curadores",
@@ -7130,7 +7165,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 27/11/2026 · 9 vistas al 17/12/2026"
+     "En vivo · público desde el 27/11/2026 · 9 vistas al 18/12/2026"
     ],
     [
      "Serie promo",
@@ -7161,6 +7196,51 @@
     [
      "HyperFollow",
      "https://distrokid.com/hyperfollow/lastcall14/wide-awake"
+    ]
+   ]
+  },
+  "Fly in the Fire": {
+   "letra": "Canción del flujo del coro con Brayan (28/11/2026). Carpeta original con las tomas y la semilla: `aprendi-a-volar/`. Esta copia con el slug del título existe para que el pipeline del panel (enriquece_datos.py) encuentre la letra por el nombre de la canción.\n\n## Letra\n\n[Verse 1]\nYou thought you'd leave me on the ground\nBut I learned to fly inside the fire\nNow you see me pass and your ego hits the ground\n'Cause he who laughs last runs the game\n\n[Pre-Chorus]\nI kept every word you said\nLike a list I had to burn\n\n[Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine\n\n[Verse 2]\nNow you hear my name and you change the subject\nTell your friends it was luck, it was fate\nBut you were there when the fire started\nYou're just mad I walked out of the flames\n\n[Pre-Chorus]\nI kept every word you said\nLike a list I had to burn\n\n[Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine\n\n[Bridge]\nNo wings, no halo, no rescue\nJust a man who refused to stay down\n\n[Final Chorus]\nI learned to fly in the fire\nWhile you stood there watching me fall\nI learned to fly in the fire\nNow I don't look down at all\nYou left me on the ground like it was over\nThe last laugh — yeah, it's mine",
+   "datos": [
+    [
+     "Publicada",
+     "18/12/2026"
+    ],
+    [
+     "Plataformas",
+     "DistroKid"
+    ],
+    [
+     "Distribuidora",
+     "DistroKid"
+    ],
+    [
+     "Canción de la Sala",
+     "«I Learned to Fly in the Fire» T1 (producción)"
+    ]
+   ],
+   "estadisticas": [
+    [
+     "Spotify",
+     "En vivo · verificada pública el 18/12/2026 (salida 18/12/2026, duración 2:29)"
+    ],
+    [
+     "Video oficial (YouTube)",
+     "En vivo · público desde el 18/12/2026 · 4 vistas al 18/12/2026"
+    ]
+   ],
+   "enlaces": [
+    [
+     "Spotify — la canción",
+     "https://open.spotify.com/track/666aw7H5NGZVVFeZDZx8Xd"
+    ],
+    [
+     "Video oficial (YouTube)",
+     "https://www.youtube.com/watch?v=G2ZsAJ6E8eA"
+    ],
+    [
+     "HyperFollow",
+     "https://distrokid.com/hyperfollow/lastcall14/fly-in-the-fire"
     ]
    ]
   }
