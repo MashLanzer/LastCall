@@ -1,7 +1,7 @@
 {
  "version": 2,
- "actualizado": "2026-12-22",
- "revision": "2026-12-22 18:09 ET",
+ "actualizado": "2026-12-23",
+ "revision": "2026-12-23 12:54 ET",
  "app_version_code": 41,
  "app_url": "https://raw.githubusercontent.com/MashLanzer/LastCall/main/app/LastCall.apk",
  "artista": {
@@ -16,15 +16,15 @@
  "stats": {
   "spotify_oyentes": 2,
   "youtube_subs": 11,
-  "youtube_vistas": 2128,
-  "canciones": 166,
-  "tomas": 339
+  "youtube_vistas": 2142,
+  "canciones": 168,
+  "tomas": 343
  },
  "proximo_lanzamiento": {
-  "titulo": "Sencillo de enero",
+  "titulo": "White in the Closet",
   "fecha_iso": "2027-01-08",
-  "texto": "Sale el 08/01/2027 · cadencia de sencillos cada 3 semanas",
-  "presave": "",
+  "texto": "Sale el 08/01/2027 · «White in the Closet» de LAST CALL · enviado a DistroKid el 22/12/2026",
+  "presave": "https://distrokid.com/hyperfollow/lastcall14/white-in-the-closet",
   "fecha_hora_iso": "2027-01-08T00:00:00-05:00"
  },
  "canciones": [
@@ -6554,10 +6554,10 @@
   },
   {
    "titulo": "My Ring on Her Hand",
-   "estado": "Bancada",
-   "tomas": 0,
-   "bpm": "",
-   "duracion": "",
+   "estado": "En cola — lanzamiento 05/02/2027",
+   "tomas": 2,
+   "bpm": "132",
+   "duracion": "2:29",
    "tiene_portada": false,
    "tomas_detalle": [
     {
@@ -6591,10 +6591,10 @@
   },
   {
    "titulo": "White in the Closet",
-   "estado": "Bancada",
-   "tomas": 0,
-   "bpm": "",
-   "duracion": "",
+   "estado": "En producción — lanzamiento 08/01/2027",
+   "tomas": 2,
+   "bpm": "139",
+   "duracion": "2:31",
    "tiene_portada": false,
    "tomas_detalle": [
     {
@@ -6755,14 +6755,14 @@
   {
    "fecha": "08/01/2027",
    "tipo": "lanzamiento",
-   "titulo": "Sencillo de enero",
-   "detalle": "Cadencia de sencillos cada 3 semanas"
+   "titulo": "Lanzamiento de «White in the Closet»",
+   "detalle": "Sencillo en 24 tiendas vía DistroKid · toma T1 marcada «A producción» por Brayan (primera de la cola) · video oficial en YouTube el mismo día · Canvas y Artist Pick verificados el día del lanzamiento · envío a curadores · serie promo desde el 25–28/12, 1 cada 2 días"
   },
   {
-   "fecha": "29/01/2027",
+   "fecha": "05/02/2027",
    "tipo": "lanzamiento",
-   "titulo": "Sencillo de enero (segundo)",
-   "detalle": "Cadencia de sencillos cada 3 semanas"
+   "titulo": "Lanzamiento de «My Ring on Her Hand»",
+   "detalle": "Sencillo en 24 tiendas vía DistroKid · toma T1, segunda de la cola de producción · fecha fijada por Brayan el 22/12/2026 (sustituye al hueco genérico del 29/01/2027)"
   },
   {
    "fecha": "16/11/2026",
@@ -6805,6 +6805,12 @@
    "tipo": "promocion",
    "titulo": "Short 07 de «Wide Awake» — OUT NOW",
    "detalle": "Serie promocional en YouTube Shorts · 19:00 ET · día del lanzamiento"
+  },
+  {
+   "fecha": "25/12/2026",
+   "tipo": "promocion",
+   "titulo": "Serie promo de «White in the Closet»",
+   "detalle": "Arranque entre el 25 y el 28/12/2026 · 1 promo cada 2 días hasta el lanzamiento (08/01/2027) y al menos 1 semana después · fragmento único: el primer coro completo · visual nuevo con la receta HyperFrames v2 aprobada (publicación directa, sin revisión previa desde el 22/12/2026)"
   }
  ],
  "descartadas": [
@@ -6885,11 +6891,11 @@
    },
    {
     "fecha_iso": "2027-01-08",
-    "titulo": ""
+    "titulo": "White in the Closet"
    },
    {
-    "fecha_iso": "2027-01-29",
-    "titulo": ""
+    "fecha_iso": "2027-02-05",
+    "titulo": "My Ring on Her Hand"
    }
   ],
   "produccion": [
@@ -6902,6 +6908,16 @@
     "titulo": "Fly in the Fire",
     "paso": "Lanzada el 18/12/2026 — en vivo en Spotify y video oficial en YouTube",
     "detalle": "La toma subida es «I Learned to Fly in the Fire» T1"
+   },
+   {
+    "titulo": "White in the Closet",
+    "paso": "En producción — lanzamiento 08/01/2027 · enviada a DistroKid el 22/12/2026",
+    "detalle": "La toma subida es «White in the Closet» T1 (primera de la cola)"
+   },
+   {
+    "titulo": "My Ring on Her Hand",
+    "paso": "En cola — lanzamiento 05/02/2027 · enviada a DistroKid el 23/12/2026",
+    "detalle": "La toma subida es «My Ring on Her Hand» T1 (segunda de la cola)"
    }
   ],
   "curadores": [
@@ -7100,11 +7116,11 @@
    "estadisticas": [
     [
      "Video oficial (YouTube)",
-     "74 vistas · 20/12/2026"
+     "74 vistas · 23/12/2026"
     ],
     [
      "Lyric Video (YouTube)",
-     "117 vistas · 20/12/2026"
+     "118 vistas · 23/12/2026"
     ],
     [
      "Curadores",
@@ -7165,7 +7181,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 27/11/2026 · 9 vistas al 20/12/2026"
+     "En vivo · público desde el 27/11/2026 · 9 vistas al 23/12/2026"
     ],
     [
      "Serie promo",
@@ -7226,7 +7242,7 @@
     ],
     [
      "Video oficial (YouTube)",
-     "En vivo · público desde el 18/12/2026 · 37 vistas al 20/12/2026"
+     "En vivo · público desde el 18/12/2026 · 40 vistas al 23/12/2026"
     ]
    ],
    "enlaces": [
